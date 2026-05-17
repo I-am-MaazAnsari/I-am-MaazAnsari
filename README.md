@@ -10,7 +10,7 @@
 
 👯 I'm open to collaborating on **DevOps, Cloud Infrastructure, and GitOps projects.**
 
-💬 Ask me about **AWS EKS, Kubernetes, Jenkins, ArgoCD, Terraform, Prometheus, Grafana.**
+💬 Ask me about **Agentic AI, AWS EKS, Kubernetes, Jenkins, ArgoCD, Terraform, Prometheus, Grafana, GitOps, Sagemaker, Bedrock.**
 
 📫 Reach me at **maazansari.86@gmail.com**
 
